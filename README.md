@@ -32,4 +32,8 @@ See the dashboard screenshot available in this repository.
 
 ## Author
 Devanathan A
-Dashboard.png
+
+
+## Power BI Dashboard
+
+![HR Analytics Dashboard](Dashboard.png)
